@@ -1,16 +1,60 @@
-# React + Vite
+# 🛒 E-Commerce Frontend - Header 
+A premium, modern, and highly responsive E-Commerce frontend architecture built using React 19 and bundled with Vite for lightning-fast performance. This repository features a completely functional landing page grid alongside a sleek authentication layout.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🛠️ Tech Stack
+Core Framework: React 19 (Using Vite for optimal HMR and fast build times)
 
-Currently, two official plugins are available:
+UI Components: Material UI (MUI v7) & Emotion for customizable, styled layouts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Routing: React Router DOM v7 for seamless single-page navigation.
 
-## React Compiler
+Geospatial / Maps: Leaflet & React Leaflet v5 for handling physical store maps or interactive tracking.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+Linting: ESLint 9 configuration for strict code quality and formatting safety.
 
-## Expanding the ESLint configuration
+<img width="915" height="2702" alt="screencapture-localhost-5173-2026-05-25-17_01_15" src="https://github.com/user-attachments/assets/3081a25c-d0cf-4dd2-8d48-a5aa8299d5be" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+# ✨ Key Features
+Dynamic Landing Page: Clean navigation framework, dynamic content blocks, production-ready footer, and fully optimized component grids.
+
+Integrated Maps: Embedded interactive map coordinates leveraging Leaflet to map out brick-and-mortar storefronts natively.
+
+Sleek Login Form: Minimalist, validation-ready user registration/login template styled gracefully with MUI tokens.
+
+Breakpoints Optimization: Tailored fluid rendering engine prioritizing pixel-perfect mobile-first designs.
+
+🚀 Quick Start
+Prerequisites
+Ensure you have Node.js (v18+ recommended) installed on your system.
+
+Installation Steps
+Clone the repository:
+
+Bash
+git clone https://github.com/CheSubhro/your-repo-name.git
+cd your-repo-name
+Install local packages:
+
+Bash
+npm install
+Spin up the development environment:
+
+Bash
+npm run dev
+View App:
+Open your browser to http://localhost:5173 to see the live server.
+
+⚙️ Available Scripts
+npm run dev - Starts local development instance.
+
+npm run build - Bundles production-optimized static assets into the /dist directory.
+
+npm run lint - Code-quality checks via ESLint rules.
+
+npm run preview - Locally review the production-bundled files prior to remote delivery.
+
+📝 License
+This project is open-source and intended for personal portfolio and educational use.
+
+Developed with ❤️ by CheSubhro
