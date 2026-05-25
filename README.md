@@ -32,7 +32,7 @@ Installation Steps
 Clone the repository:
 
 Bash
-git clone https://github.com/CheSubhro/your-repo-name.git
+[git clone https://github.com/CheSubhro/your-repo-name.git](https://github.com/CheSubhro/Header-Ecommerce-Production-Ready.git)
 cd your-repo-name
 Install local packages:
 
